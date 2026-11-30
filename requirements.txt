@@ -1,0 +1,12 @@
+sarvamai
+langchain
+langchain-core
+langchain-google-genai
+langchain-groq
+langgraph
+
+ipykernel
+python-dotenv
+pydantic
+numpy
+pandas
